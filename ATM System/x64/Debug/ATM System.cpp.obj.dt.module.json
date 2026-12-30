@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ATM System\\x64\\Debug\\ATM System.cpp.obj.dt.obj",
+            "outputs": [
+                "ATM System\\x64\\Debug\\ATM System.cpp.obj.dt.module.json",
+                "ATM System\\x64\\Debug\\ATM System.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
